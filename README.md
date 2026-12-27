@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Repository Consolidated:** Active development and prebuilt Windows x64 IDA Pro 9.5+ binaries have moved to [**ProximaV/ida-suite**](https://github.com/ProximaV/ida-suite) (see [$(System.Collections.DictionaryEntry.Value)](https://github.com/ProximaV/ida-suite/tree/main/architectures/spu/spudec) and [**Releases**](https://github.com/ProximaV/ida-suite/releases)).
+
 # spudec — Native C++17 Cell SPU Decompiler & Scripting SDK for IDA Pro 9.5
 
 `spudec` is a compiled native C++17 decompiler plugin (`spudec.dll`) and multi-language scripting SDK (`C++`, `IDAPython`, `ida_hexrays` shim, and `IDC`) for the Cell Broadband Engine Synergistic Processing Unit (`PLFM_SPU`), built for IDA Pro 9.5+.
